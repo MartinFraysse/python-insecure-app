@@ -1,0 +1,11 @@
+# .trivyignore
+# Format attendu : ID de CVE avec justification obligatoire
+
+# CVE-2021-33503 : ReDoS dans urllib3 (parsing d'URL avec beaucoup de "@" dans l'authority)
+# Justification AppSec : L'URL parsing vulnérable n'est invoqué que sur des endpoints de diagnostic
+# internes sans exposition directe à Internet (Reachability nulle).
+# Note : urllib3 est désormais épinglé en 2.8.0 (corrigé depuis 1.26.5) ; l'exception reste
+# documentée pour la traçabilité et expire automatiquement (syntaxe Trivy "exp:").
+# Date d'expiration de l'exception : 2026-12-31
+# Revue par : Security Champion ESIEA
+CVE-2021-33503 exp:2026-12-31
